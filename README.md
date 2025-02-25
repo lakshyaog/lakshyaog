@@ -191,7 +191,7 @@
   
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=lakshyaog&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=FF69B4&currStreakLabel=8A2BE2">
-    <img width="49%" alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=lakshyaog&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=FF69B4&currStreakLabel=8A2BE2">
+    <img width="49%" alt="Streak" src="https://github-readme-streak-stats.herokuapp.com?user=lakshyaog&theme=tokyonight_duo&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&stroke=FF69B4&ring=8A2BE2&fire=FF69B4&currStreakLabel=FF69B4">
   </picture>
 </div>
 
