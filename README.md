@@ -127,7 +127,9 @@ const lakshya = {
 ## 📈 **CONTRIBUTION GRAPH**
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyaog&custom_title=Lakshya's%20Ninja%20Way%20-%20Contribution%20Graph&bg_color=0D1117&color=8A2BE2&line=FF69B4&point=FFFFFF&area=true&hide_border=true&area_color=8A2BE2" width="100%" />
+  
+[![Lakshya's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=lakshyaog&custom_title=Lakshya's%20Ninja%20Way%20-%20Contribution%20Graph&bg_color=0d1117&color=8a2be2&line=ff69b4&point=ffffff&area=true&hide_border=true&area_color=8a2be2)](https://github.com/lakshyaog)
+
 </div>
 
 ---
@@ -217,7 +219,9 @@ graph LR
 ## 🐍 **CONTRIBUTION SNAKE**
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+  
+![snake gif](https://github.com/lakshyaog/lakshyaog/blob/output/github-contribution-grid-snake.svg)
+
 </div>
 
 ---
